@@ -4,19 +4,19 @@
     "url": "https://www.topwebtelecom.net.br",
     "icon": "https://icons.duckduckgo.com/ip3/www.topwebtelecom.net.br.ico",
     "slug": "site-top-web",
-    "status": "down",
-    "uptime": "93.24%",
-    "uptimeDay": "57.80%",
-    "uptimeWeek": "93.97%",
-    "uptimeMonth": "98.54%",
-    "uptimeYear": "93.24%",
-    "time": 1114,
-    "timeDay": 15643,
-    "timeWeek": 7883,
-    "timeMonth": 3417,
-    "timeYear": 1114,
+    "status": "up",
+    "uptime": "93.29%",
+    "uptimeDay": "57.37%",
+    "uptimeWeek": "93.91%",
+    "uptimeMonth": "98.53%",
+    "uptimeYear": "93.29%",
+    "time": 1132,
+    "timeDay": 14191,
+    "timeWeek": 7804,
+    "timeMonth": 3509,
+    "timeYear": 1132,
     "dailyMinutesDown": {
-      "2026-08-04": 227,
+      "2026-08-04": 110,
       "2026-08-05": 145,
       "2026-08-06": 681,
       "2026-08-07": 121,
@@ -49,7 +49,7 @@
       "2026-08-28": 461,
       "2026-11-25": 30,
       "2026-12-17": 146,
-      "2026-12-18": 463
+      "2026-12-18": 469
     }
   }
 ]
